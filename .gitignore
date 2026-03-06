@@ -1,0 +1,27 @@
+# Environments
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# PDFs and heavy files (optional, but good practice unless you want them versioned)
+*.pdf
+*.xlsx
+*.docx
+*.png
+!7a819018-8d6d-427e-a4ce-1ee4e7c368e8.png
